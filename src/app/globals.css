@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #0a0e1a;
+  --color-navy-900: #0f1424;
+  --color-navy-800: #161c30;
+  --color-navy-700: #1e2640;
+  --color-navy-600: #2a3350;
+  --color-navy-500: #3a4568;
+
+  --color-gold-400: #d4b06a;
+  --color-gold-500: #c8a45c;
+  --color-gold-600: #b8944c;
+  --color-gold-700: #a0803e;
+
+  --font-sans: "Inter", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Meiryo",
+    sans-serif;
+}
+
+body {
+  background-color: var(--color-navy-950);
+  color: #e2e8f0;
+}
